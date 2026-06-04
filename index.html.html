@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poornachandra M | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--primary:#1f3a5f;
+--accent:#2c7a7b;
+--gold:#c9a227;
+--light:#f8fafc;
+--text:#2d3748;
+--card:#ffffff;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:var(--light);
+color:var(--text);
+}
+
+header{
+background:linear-gradient(135deg,#1f3a5f,#284b74);
+color:white;
+padding:70px 10%;
+}
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+flex-wrap:wrap;
+gap:40px;
+}
+
+.hero-text{
+flex:1;
+min-width:300px;
+}
+
+.hero-text h1{
+font-size:3rem;
+margin-bottom:10px;
+}
+
+.hero-text h2{
+font-weight:400;
+color:#dbeafe;
+margin-bottom:20px;
+}
+
+.hero-text p{
+line-height:1.8;
+max-width:650px;
+}
+
+.hero-image{
+flex:0.6;
+text-align:center;
+}
+
+.hero-image img{
+width:280px;
+height:320px;
+object-fit:cover;
+border-radius:20px;
+border:5px solid rgba(255,255,255,0.2);
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+nav{
+background:white;
+position:sticky;
+top:0;
+z-index:999;
+box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+nav ul{
+display:flex;
+justify-content:center;
+list-style:none;
+flex-wrap:wrap;
+}
+
+nav li{
+margin:15px;
+}
+
+nav a{
+text-decoration:none;
+color:var(--primary);
+font-weight:600;
+transition:0.3s;
+}
+
+nav a:hover{
+color:var(--accent);
+}
+
+section{
+padding:80px 10%;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:50px;
+}
+
+.section-title h2{
+font-size:2.3rem;
+color:var(--primary);
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:var(--card);
+padding:25px;
+border-radius:18px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.timeline{
+border-left:4px solid var(--accent);
+padding-left:25px;
+}
+
+.timeline-item{
+margin-bottom:30px;
+}
+
+.timeline-item h3{
+color:var(--primary);
+}
+
+.achievement{
+border-left:5px solid var(--gold);
+}
+
+.goal{
+border-left:5px solid var(--accent);
+}
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:12px 0;
+font-size:1.05rem;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 24px;
+background:var(--accent);
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-weight:600;
+}
+
+footer{
+background:var(--primary);
+color:white;
+text-align:center;
+padding:30px;
+margin-top:50px;
+}
+
+.highlight{
+color:var(--gold);
+font-weight:600;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<div class="hero">
+
+<div class="hero-text">
+<h1>POORNACHANDRA M</h1>
+<h2>Electronics & Communication Engineering Student</h2>
+
+<p>
+I am a passionate Electronics and Communication Engineering student at
+RV Institute of Technology and Management with a strong interest in
+embedded systems, IoT, power electronics and emerging technologies.
+My long-term vision is to pursue higher studies in core ECE domains and
+contribute to the automobile industry as a specialist in power electronics.
+</p>
+
+<a class="btn"
+href="https://www.linkedin.com/in/poornachandra-m-a5514b386"
+target="_blank">
+LinkedIn Profile
+</a>
+
+</div>
+
+<div class="hero-image">
+<img src="profile.jpeg" alt="Poornachandra M">
+</div>
+
+</div>
+</header>
+
+<nav>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#achievements">Achievements</a></li>
+<li><a href="#leadership">Leadership</a></li>
+<li><a href="#goals">Goals</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section id="about">
+<div class="section-title">
+<h2>About Me</h2>
+</div>
+
+<div class="card">
+<p>
+I am currently pursuing a Bachelor of Engineering in Electronics and
+Communication Engineering. Throughout my academic journey, I have
+demonstrated excellence in academics, extracurricular activities and
+leadership. My interests lie in power electronics, embedded systems,
+automotive technologies and innovation-driven engineering solutions.
+</p>
+</div>
+</section>
+
+<section id="education">
+
+<div class="section-title">
+<h2>Educational Journey</h2>
+</div>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>BGS Public School</h3>
+<p>2010 – 2023</p>
+<p>Nursery to 10th Standard</p>
+</div>
+
+<div class="timeline-item">
+<h3>BGS PU College</h3>
+<p>2023 – 2025</p>
+<p>1st PU and 2nd PU</p>
+</div>
+
+<div class="timeline-item">
+<h3>RV Institute of Technology and Management</h3>
+<p>2025 – 2029</p>
+<p>B.E. in Electronics and Communication Engineering</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="achievements">
+
+<div class="section-title">
+<h2>Achievements</h2>
+</div>
+
+<div class="cards">
+
+<div class="card achievement">
+<h3>🥈 State Level Abacus Competition</h3>
+<p>
+2-Time Brainobrain State Level Abacus Competition
+Silver Medalist.
+</p>
+</div>
+
+<div class="card achievement">
+<h3>🏆 Best All Rounder Award</h3>
+<p>
+Recognized for excellence in academics,
+leadership and extracurricular activities.
+</p>
+</div>
+
+<div class="card achievement">
+<h3>🎯 Competition Winner</h3>
+<p>
+Won and participated in multiple intra-school
+and inter-school competitions.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="leadership">
+
+<div class="section-title">
+<h2>Leadership Experience</h2>
+</div>
+
+<div class="card">
+<h3>Vice Cultural Secretary</h3>
+
+<p>
+Served as Vice Cultural Secretary in school,
+coordinating cultural events, managing student
+participation and fostering teamwork among peers.
+This role strengthened my communication,
+organization and leadership skills.
+</p>
+
+</div>
+
+</section>
+
+<section id="goals">
+
+<div class="section-title">
+<h2>Career Vision & Goals</h2>
+</div>
+
+<div class="cards">
+
+<div class="card goal">
+<h3>Short-Term Goals</h3>
+<ul>
+<li>Master core ECE concepts.</li>
+<li>Develop expertise in embedded systems.</li>
+<li>Build innovative engineering projects.</li>
+<li>Gain practical industry exposure.</li>
+</ul>
+</div>
+
+<div class="card goal">
+<h3>Long-Term Goals</h3>
+<ul>
+<li>Pursue a Master's degree in core ECE.</li>
+<li>Specialize in Power Electronics.</li>
+<li>Contribute to Electric Vehicle technologies.</li>
+<li>Become an Automobile Industry Specialist.</li>
+</ul>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="section-title">
+<h2>Contact Information</h2>
+</div>
+
+<div class="card contact">
+
+<p><strong>Email:</strong> poornachandram456@gmail.com</p>
+
+<p><strong>Phone:</strong> +91 9513869402</p>
+
+<p><strong>Address:</strong>
+#55, 1st Cross, 'D' Block,
+Sri Krishna Garden Layout,
+Bangalore - 560059
+</p>
+
+<p>
+<strong>LinkedIn:</strong><br>
+<a href="https://www.linkedin.com/in/poornachandra-m-a5514b386" target="_blank">
+View My LinkedIn Profile
+</a>
+</p>
+
+</div>
+
+</section>
+
+<footer>
+<p>
+© 2026 Poornachandra M |
+Electronics & Communication Engineering Student
+</p>
+</footer>
+
+</body>
+</html>
